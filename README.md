@@ -35,6 +35,11 @@ py src/generate_dummy_data.py
 py src/etl_dashboard_metrics.py
 ~~~
 
+
+## 🚀 Demo Interactivo en Vivo
+👉 **[Abrir Dashboard Interactivo (Streamlit App)](https://TU-ENLACE.streamlit.app)**  
+*(Incluye selector de roles para probar el funcionamiento de Row-Level Security por región).*
+
 ---
 
 ## 👨‍💻 Autor
