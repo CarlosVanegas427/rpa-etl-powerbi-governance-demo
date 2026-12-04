@@ -37,7 +37,7 @@ py src/etl_dashboard_metrics.py
 
 
 ## 🚀 Demo Interactivo en Vivo
-👉 **[Abrir Dashboard Interactivo (Streamlit App)](https://TU-ENLACE.streamlit.app)**  
+👉 **[Abrir Dashboard Interactivo (Streamlit App)]([https://TU-ENLACE.streamlit.app](https://rpa-etl-powerbi-governance-demo-ktkzrufslyddrxyrbfk6fq.streamlit.app/))**  
 *(Incluye selector de roles para probar el funcionamiento de Row-Level Security por región).*
 
 ---
