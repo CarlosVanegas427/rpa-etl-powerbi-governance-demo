@@ -1,0 +1,5 @@
+region_id,region_nombre,gerente_email
+1,Centro (Bogotá),gerente.centro@empresa.com
+2,Norte (Caribe),gerente.norte@empresa.com
+3,Occidente (Pacífico),gerente.occidente@empresa.com
+4,Oriente,gerente.oriente@empresa.com

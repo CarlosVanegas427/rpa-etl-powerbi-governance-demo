@@ -1,0 +1,555 @@
+anio_mes,region_nombre,linea_negocio,canal_procesamiento,total_transacciones,ingresos_totales_usd,tiempo_promedio_min,tasa_cumplimiento_sla
+2025-01,Centro (Bogotá),Banca & Riesgo,Automatizado (RPA/IA),22,173595.22,1.71,0.8636
+2025-01,Centro (Bogotá),Banca & Riesgo,Manual,8,56603.47,33.47,1.0
+2025-01,Centro (Bogotá),Salud & Farma,Automatizado (RPA/IA),22,196396.82,1.66,0.9545
+2025-01,Centro (Bogotá),Salud & Farma,Manual,9,94628.43,31.26,1.0
+2025-01,Centro (Bogotá),Telecomunicaciones,Automatizado (RPA/IA),24,170312.16,1.6,1.0
+2025-01,Centro (Bogotá),Telecomunicaciones,Manual,11,80488.65,27.01,1.0
+2025-01,Norte (Caribe),Banca & Riesgo,Automatizado (RPA/IA),6,49010.84,1.66,0.8333
+2025-01,Norte (Caribe),Banca & Riesgo,Manual,4,33726.0,23.82,1.0
+2025-01,Norte (Caribe),Salud & Farma,Automatizado (RPA/IA),10,65131.38,1.9,1.0
+2025-01,Norte (Caribe),Salud & Farma,Manual,6,34474.82,24.65,1.0
+2025-01,Norte (Caribe),Telecomunicaciones,Automatizado (RPA/IA),7,44276.39,1.55,1.0
+2025-01,Norte (Caribe),Telecomunicaciones,Manual,3,4759.45,36.94,0.6667
+2025-01,Occidente (Pacífico),Banca & Riesgo,Automatizado (RPA/IA),7,62390.2,2.24,1.0
+2025-01,Occidente (Pacífico),Banca & Riesgo,Manual,5,38191.06,36.01,1.0
+2025-01,Occidente (Pacífico),Salud & Farma,Automatizado (RPA/IA),12,88748.68,1.75,1.0
+2025-01,Occidente (Pacífico),Salud & Farma,Manual,5,33369.94,33.85,1.0
+2025-01,Occidente (Pacífico),Telecomunicaciones,Automatizado (RPA/IA),18,173004.59,1.62,1.0
+2025-01,Occidente (Pacífico),Telecomunicaciones,Manual,3,30781.11,32.03,1.0
+2025-01,Oriente,Banca & Riesgo,Automatizado (RPA/IA),7,42605.39,1.58,1.0
+2025-01,Oriente,Banca & Riesgo,Manual,3,21862.44,25.59,1.0
+2025-01,Oriente,Salud & Farma,Automatizado (RPA/IA),4,26659.96,1.81,1.0
+2025-01,Oriente,Salud & Farma,Manual,9,85098.49,31.79,1.0
+2025-01,Oriente,Telecomunicaciones,Automatizado (RPA/IA),13,117812.63,1.91,0.9231
+2025-01,Oriente,Telecomunicaciones,Manual,3,30897.61,29.02,1.0
+2025-02,Centro (Bogotá),Banca & Riesgo,Automatizado (RPA/IA),23,162349.23,1.88,0.913
+2025-02,Centro (Bogotá),Banca & Riesgo,Manual,8,71593.45,24.31,0.875
+2025-02,Centro (Bogotá),Salud & Farma,Automatizado (RPA/IA),26,225868.31,1.66,0.9231
+2025-02,Centro (Bogotá),Salud & Farma,Manual,8,60317.33,32.25,1.0
+2025-02,Centro (Bogotá),Telecomunicaciones,Automatizado (RPA/IA),25,217453.87,1.8,1.0
+2025-02,Centro (Bogotá),Telecomunicaciones,Manual,9,89961.9,34.23,1.0
+2025-02,Norte (Caribe),Banca & Riesgo,Automatizado (RPA/IA),9,69341.74,1.61,1.0
+2025-02,Norte (Caribe),Banca & Riesgo,Manual,2,9355.54,37.38,1.0
+2025-02,Norte (Caribe),Salud & Farma,Automatizado (RPA/IA),9,82865.69,1.71,1.0
+2025-02,Norte (Caribe),Salud & Farma,Manual,2,18900.77,23.2,1.0
+2025-02,Norte (Caribe),Telecomunicaciones,Automatizado (RPA/IA),9,55539.76,2.25,1.0
+2025-02,Norte (Caribe),Telecomunicaciones,Manual,6,46570.18,30.36,0.6667
+2025-02,Occidente (Pacífico),Banca & Riesgo,Automatizado (RPA/IA),8,64805.66,2.07,0.875
+2025-02,Occidente (Pacífico),Banca & Riesgo,Manual,5,57196.47,36.76,1.0
+2025-02,Occidente (Pacífico),Salud & Farma,Automatizado (RPA/IA),11,96769.81,1.91,1.0
+2025-02,Occidente (Pacífico),Salud & Farma,Manual,5,36264.27,26.95,1.0
+2025-02,Occidente (Pacífico),Telecomunicaciones,Automatizado (RPA/IA),6,62556.44,2.16,1.0
+2025-02,Occidente (Pacífico),Telecomunicaciones,Manual,2,19558.47,32.82,1.0
+2025-02,Oriente,Banca & Riesgo,Automatizado (RPA/IA),6,46741.43,1.64,0.8333
+2025-02,Oriente,Banca & Riesgo,Manual,1,813.05,17.7,1.0
+2025-02,Oriente,Salud & Farma,Automatizado (RPA/IA),7,41032.98,1.48,0.7143
+2025-02,Oriente,Salud & Farma,Manual,1,3198.46,32.27,1.0
+2025-02,Oriente,Telecomunicaciones,Automatizado (RPA/IA),6,52603.44,1.79,0.8333
+2025-02,Oriente,Telecomunicaciones,Manual,1,6846.79,35.71,0.0
+2025-03,Centro (Bogotá),Banca & Riesgo,Automatizado (RPA/IA),14,111928.62,2.01,1.0
+2025-03,Centro (Bogotá),Banca & Riesgo,Manual,16,117734.5,29.08,0.875
+2025-03,Centro (Bogotá),Salud & Farma,Automatizado (RPA/IA),19,153727.48,1.57,1.0
+2025-03,Centro (Bogotá),Salud & Farma,Manual,14,134974.57,30.12,1.0
+2025-03,Centro (Bogotá),Telecomunicaciones,Automatizado (RPA/IA),17,112698.42,1.79,0.8235
+2025-03,Centro (Bogotá),Telecomunicaciones,Manual,15,103765.05,29.9,1.0
+2025-03,Norte (Caribe),Banca & Riesgo,Automatizado (RPA/IA),4,14244.19,1.94,1.0
+2025-03,Norte (Caribe),Banca & Riesgo,Manual,4,24852.28,25.18,1.0
+2025-03,Norte (Caribe),Salud & Farma,Automatizado (RPA/IA),11,81497.85,1.82,0.8182
+2025-03,Norte (Caribe),Salud & Farma,Manual,5,35478.29,32.59,0.8
+2025-03,Norte (Caribe),Telecomunicaciones,Automatizado (RPA/IA),11,94734.94,2.02,1.0
+2025-03,Norte (Caribe),Telecomunicaciones,Manual,5,42647.23,21.58,0.8
+2025-03,Occidente (Pacífico),Banca & Riesgo,Automatizado (RPA/IA),11,67961.94,1.64,0.9091
+2025-03,Occidente (Pacífico),Banca & Riesgo,Manual,7,71864.09,28.0,1.0
+2025-03,Occidente (Pacífico),Salud & Farma,Automatizado (RPA/IA),12,71302.86,1.81,0.9167
+2025-03,Occidente (Pacífico),Salud & Farma,Manual,5,33579.79,34.66,1.0
+2025-03,Occidente (Pacífico),Telecomunicaciones,Automatizado (RPA/IA),9,64321.58,1.75,1.0
+2025-03,Occidente (Pacífico),Telecomunicaciones,Manual,3,30106.01,34.54,1.0
+2025-03,Oriente,Banca & Riesgo,Automatizado (RPA/IA),2,10747.37,1.27,1.0
+2025-03,Oriente,Banca & Riesgo,Manual,5,27756.68,26.38,1.0
+2025-03,Oriente,Salud & Farma,Automatizado (RPA/IA),14,129660.17,1.7,1.0
+2025-03,Oriente,Telecomunicaciones,Automatizado (RPA/IA),7,61456.17,1.88,0.8571
+2025-03,Oriente,Telecomunicaciones,Manual,2,12198.38,24.38,1.0
+2025-04,Centro (Bogotá),Banca & Riesgo,Automatizado (RPA/IA),25,198348.88,1.88,0.92
+2025-04,Centro (Bogotá),Banca & Riesgo,Manual,18,165182.34,29.38,0.9444
+2025-04,Centro (Bogotá),Salud & Farma,Automatizado (RPA/IA),23,167108.05,1.85,0.8696
+2025-04,Centro (Bogotá),Salud & Farma,Manual,8,71088.28,34.51,1.0
+2025-04,Centro (Bogotá),Telecomunicaciones,Automatizado (RPA/IA),20,133530.94,1.7,0.85
+2025-04,Centro (Bogotá),Telecomunicaciones,Manual,10,86815.79,30.58,1.0
+2025-04,Norte (Caribe),Banca & Riesgo,Automatizado (RPA/IA),14,111694.79,1.6,0.9286
+2025-04,Norte (Caribe),Banca & Riesgo,Manual,5,47090.46,29.68,0.8
+2025-04,Norte (Caribe),Salud & Farma,Automatizado (RPA/IA),8,56313.43,1.63,1.0
+2025-04,Norte (Caribe),Salud & Farma,Manual,3,27033.82,32.04,1.0
+2025-04,Norte (Caribe),Telecomunicaciones,Automatizado (RPA/IA),15,110123.85,1.79,0.9333
+2025-04,Norte (Caribe),Telecomunicaciones,Manual,2,15217.77,26.56,1.0
+2025-04,Occidente (Pacífico),Banca & Riesgo,Automatizado (RPA/IA),13,99572.03,1.83,0.9231
+2025-04,Occidente (Pacífico),Banca & Riesgo,Manual,2,19982.14,30.66,1.0
+2025-04,Occidente (Pacífico),Salud & Farma,Automatizado (RPA/IA),14,128083.42,1.71,0.9286
+2025-04,Occidente (Pacífico),Salud & Farma,Manual,3,25655.99,28.6,1.0
+2025-04,Occidente (Pacífico),Telecomunicaciones,Automatizado (RPA/IA),15,86722.59,1.7,0.9333
+2025-04,Occidente (Pacífico),Telecomunicaciones,Manual,4,29975.37,28.67,1.0
+2025-04,Oriente,Banca & Riesgo,Automatizado (RPA/IA),7,38459.61,1.78,1.0
+2025-04,Oriente,Banca & Riesgo,Manual,2,13893.12,25.49,1.0
+2025-04,Oriente,Salud & Farma,Automatizado (RPA/IA),8,53877.96,1.8,1.0
+2025-04,Oriente,Salud & Farma,Manual,1,12354.95,36.0,1.0
+2025-04,Oriente,Telecomunicaciones,Automatizado (RPA/IA),8,51621.16,2.28,1.0
+2025-04,Oriente,Telecomunicaciones,Manual,4,26212.73,25.86,1.0
+2025-05,Centro (Bogotá),Banca & Riesgo,Automatizado (RPA/IA),17,110615.23,1.99,1.0
+2025-05,Centro (Bogotá),Banca & Riesgo,Manual,11,47369.86,27.52,1.0
+2025-05,Centro (Bogotá),Salud & Farma,Automatizado (RPA/IA),24,213060.3,1.8,1.0
+2025-05,Centro (Bogotá),Salud & Farma,Manual,6,63354.61,32.87,1.0
+2025-05,Centro (Bogotá),Telecomunicaciones,Automatizado (RPA/IA),21,140074.4,1.56,0.9048
+2025-05,Centro (Bogotá),Telecomunicaciones,Manual,12,98313.57,29.89,1.0
+2025-05,Norte (Caribe),Banca & Riesgo,Automatizado (RPA/IA),9,56070.53,1.49,0.6667
+2025-05,Norte (Caribe),Banca & Riesgo,Manual,2,5575.27,29.38,1.0
+2025-05,Norte (Caribe),Salud & Farma,Automatizado (RPA/IA),10,82136.45,1.47,0.9
+2025-05,Norte (Caribe),Salud & Farma,Manual,6,42151.38,33.29,1.0
+2025-05,Norte (Caribe),Telecomunicaciones,Automatizado (RPA/IA),9,70075.68,2.16,1.0
+2025-05,Norte (Caribe),Telecomunicaciones,Manual,5,41961.65,30.46,0.8
+2025-05,Occidente (Pacífico),Banca & Riesgo,Automatizado (RPA/IA),9,88130.27,1.46,1.0
+2025-05,Occidente (Pacífico),Banca & Riesgo,Manual,5,46952.95,30.81,1.0
+2025-05,Occidente (Pacífico),Salud & Farma,Automatizado (RPA/IA),12,78513.9,1.43,0.8333
+2025-05,Occidente (Pacífico),Salud & Farma,Manual,4,49798.95,25.34,1.0
+2025-05,Occidente (Pacífico),Telecomunicaciones,Automatizado (RPA/IA),15,140627.33,1.5,1.0
+2025-05,Occidente (Pacífico),Telecomunicaciones,Manual,6,51524.38,33.4,1.0
+2025-05,Oriente,Banca & Riesgo,Automatizado (RPA/IA),8,64961.83,1.61,0.75
+2025-05,Oriente,Banca & Riesgo,Manual,6,47454.51,32.28,0.8333
+2025-05,Oriente,Salud & Farma,Automatizado (RPA/IA),8,58614.65,1.79,0.875
+2025-05,Oriente,Salud & Farma,Manual,2,20399.81,31.61,1.0
+2025-05,Oriente,Telecomunicaciones,Automatizado (RPA/IA),4,44685.66,1.59,1.0
+2025-05,Oriente,Telecomunicaciones,Manual,4,37285.57,27.55,1.0
+2025-06,Centro (Bogotá),Banca & Riesgo,Automatizado (RPA/IA),21,168723.39,2.02,1.0
+2025-06,Centro (Bogotá),Banca & Riesgo,Manual,5,35308.03,28.16,0.8
+2025-06,Centro (Bogotá),Salud & Farma,Automatizado (RPA/IA),19,133398.73,1.87,1.0
+2025-06,Centro (Bogotá),Salud & Farma,Manual,7,55740.78,26.77,1.0
+2025-06,Centro (Bogotá),Telecomunicaciones,Automatizado (RPA/IA),16,161370.15,1.68,0.875
+2025-06,Centro (Bogotá),Telecomunicaciones,Manual,11,67817.36,34.63,0.9091
+2025-06,Norte (Caribe),Banca & Riesgo,Automatizado (RPA/IA),11,112428.05,1.75,1.0
+2025-06,Norte (Caribe),Banca & Riesgo,Manual,4,22366.88,29.08,1.0
+2025-06,Norte (Caribe),Salud & Farma,Automatizado (RPA/IA),12,100417.3,1.57,1.0
+2025-06,Norte (Caribe),Salud & Farma,Manual,5,37555.78,26.89,0.8
+2025-06,Norte (Caribe),Telecomunicaciones,Automatizado (RPA/IA),10,107439.88,1.8,1.0
+2025-06,Norte (Caribe),Telecomunicaciones,Manual,8,56346.74,26.92,1.0
+2025-06,Occidente (Pacífico),Banca & Riesgo,Automatizado (RPA/IA),11,89808.27,1.95,1.0
+2025-06,Occidente (Pacífico),Banca & Riesgo,Manual,3,20673.94,35.78,1.0
+2025-06,Occidente (Pacífico),Salud & Farma,Automatizado (RPA/IA),11,87655.58,2.07,1.0
+2025-06,Occidente (Pacífico),Salud & Farma,Manual,1,1434.35,37.59,1.0
+2025-06,Occidente (Pacífico),Telecomunicaciones,Automatizado (RPA/IA),15,118456.18,2.23,1.0
+2025-06,Occidente (Pacífico),Telecomunicaciones,Manual,3,12131.9,32.93,1.0
+2025-06,Oriente,Banca & Riesgo,Automatizado (RPA/IA),9,62564.25,1.86,0.8889
+2025-06,Oriente,Banca & Riesgo,Manual,6,36776.02,36.22,1.0
+2025-06,Oriente,Salud & Farma,Automatizado (RPA/IA),8,89210.83,2.04,1.0
+2025-06,Oriente,Telecomunicaciones,Automatizado (RPA/IA),10,80779.27,1.57,1.0
+2025-06,Oriente,Telecomunicaciones,Manual,2,21084.44,37.64,0.5
+2025-07,Centro (Bogotá),Banca & Riesgo,Automatizado (RPA/IA),19,137160.33,1.6,1.0
+2025-07,Centro (Bogotá),Banca & Riesgo,Manual,8,70470.76,25.82,1.0
+2025-07,Centro (Bogotá),Salud & Farma,Automatizado (RPA/IA),24,220235.17,1.92,0.9167
+2025-07,Centro (Bogotá),Salud & Farma,Manual,4,34095.09,30.46,1.0
+2025-07,Centro (Bogotá),Telecomunicaciones,Automatizado (RPA/IA),28,282148.32,1.63,0.9643
+2025-07,Centro (Bogotá),Telecomunicaciones,Manual,11,87999.23,34.01,1.0
+2025-07,Norte (Caribe),Banca & Riesgo,Automatizado (RPA/IA),10,98191.94,2.32,1.0
+2025-07,Norte (Caribe),Banca & Riesgo,Manual,3,20618.94,21.89,1.0
+2025-07,Norte (Caribe),Salud & Farma,Automatizado (RPA/IA),11,69945.77,2.01,0.7273
+2025-07,Norte (Caribe),Salud & Farma,Manual,3,30310.86,24.1,1.0
+2025-07,Norte (Caribe),Telecomunicaciones,Automatizado (RPA/IA),10,103527.02,1.95,1.0
+2025-07,Norte (Caribe),Telecomunicaciones,Manual,7,64388.8,32.64,0.8571
+2025-07,Occidente (Pacífico),Banca & Riesgo,Automatizado (RPA/IA),18,170421.77,1.76,1.0
+2025-07,Occidente (Pacífico),Banca & Riesgo,Manual,1,1281.36,20.03,1.0
+2025-07,Occidente (Pacífico),Salud & Farma,Automatizado (RPA/IA),14,117705.88,1.9,0.9286
+2025-07,Occidente (Pacífico),Salud & Farma,Manual,4,11855.4,27.54,1.0
+2025-07,Occidente (Pacífico),Telecomunicaciones,Automatizado (RPA/IA),13,84269.0,1.99,0.9231
+2025-07,Occidente (Pacífico),Telecomunicaciones,Manual,5,41405.33,29.83,1.0
+2025-07,Oriente,Banca & Riesgo,Automatizado (RPA/IA),5,53727.25,2.1,1.0
+2025-07,Oriente,Banca & Riesgo,Manual,3,27265.9,20.77,1.0
+2025-07,Oriente,Salud & Farma,Automatizado (RPA/IA),6,41660.19,1.56,1.0
+2025-07,Oriente,Salud & Farma,Manual,4,33474.69,30.27,0.75
+2025-07,Oriente,Telecomunicaciones,Automatizado (RPA/IA),5,39130.79,1.32,1.0
+2025-07,Oriente,Telecomunicaciones,Manual,4,30408.7,25.61,1.0
+2025-08,Centro (Bogotá),Banca & Riesgo,Automatizado (RPA/IA),26,186644.62,1.86,0.8846
+2025-08,Centro (Bogotá),Banca & Riesgo,Manual,7,52846.17,32.24,0.8571
+2025-08,Centro (Bogotá),Salud & Farma,Automatizado (RPA/IA),25,185289.92,1.48,0.96
+2025-08,Centro (Bogotá),Salud & Farma,Manual,9,70027.24,26.14,1.0
+2025-08,Centro (Bogotá),Telecomunicaciones,Automatizado (RPA/IA),23,186859.18,1.67,0.9565
+2025-08,Centro (Bogotá),Telecomunicaciones,Manual,5,42351.22,31.59,0.8
+2025-08,Norte (Caribe),Banca & Riesgo,Automatizado (RPA/IA),11,86132.47,1.77,0.9091
+2025-08,Norte (Caribe),Banca & Riesgo,Manual,2,8390.48,38.78,1.0
+2025-08,Norte (Caribe),Salud & Farma,Automatizado (RPA/IA),17,120378.75,1.69,1.0
+2025-08,Norte (Caribe),Salud & Farma,Manual,1,9429.61,24.53,1.0
+2025-08,Norte (Caribe),Telecomunicaciones,Automatizado (RPA/IA),14,118334.96,1.74,0.9286
+2025-08,Norte (Caribe),Telecomunicaciones,Manual,8,45695.13,29.89,1.0
+2025-08,Occidente (Pacífico),Banca & Riesgo,Automatizado (RPA/IA),16,99591.06,1.74,1.0
+2025-08,Occidente (Pacífico),Banca & Riesgo,Manual,7,55134.68,28.56,0.8571
+2025-08,Occidente (Pacífico),Salud & Farma,Automatizado (RPA/IA),16,106818.31,1.97,1.0
+2025-08,Occidente (Pacífico),Salud & Farma,Manual,3,25897.0,31.41,1.0
+2025-08,Occidente (Pacífico),Telecomunicaciones,Automatizado (RPA/IA),7,72282.14,1.91,1.0
+2025-08,Occidente (Pacífico),Telecomunicaciones,Manual,2,14670.23,32.16,1.0
+2025-08,Oriente,Banca & Riesgo,Automatizado (RPA/IA),9,63433.4,1.37,0.7778
+2025-08,Oriente,Banca & Riesgo,Manual,3,29270.02,24.1,1.0
+2025-08,Oriente,Salud & Farma,Automatizado (RPA/IA),7,60474.43,1.65,0.7143
+2025-08,Oriente,Salud & Farma,Manual,3,24310.8,35.16,1.0
+2025-08,Oriente,Telecomunicaciones,Automatizado (RPA/IA),7,51072.79,1.45,1.0
+2025-08,Oriente,Telecomunicaciones,Manual,5,36756.78,36.24,0.8
+2025-09,Centro (Bogotá),Banca & Riesgo,Automatizado (RPA/IA),20,209410.82,1.93,0.9
+2025-09,Centro (Bogotá),Banca & Riesgo,Manual,7,65399.84,34.52,1.0
+2025-09,Centro (Bogotá),Salud & Farma,Automatizado (RPA/IA),23,195147.75,1.67,0.9565
+2025-09,Centro (Bogotá),Salud & Farma,Manual,9,88295.21,34.47,0.8889
+2025-09,Centro (Bogotá),Telecomunicaciones,Automatizado (RPA/IA),22,185619.36,1.67,0.9091
+2025-09,Centro (Bogotá),Telecomunicaciones,Manual,10,90177.11,30.72,1.0
+2025-09,Norte (Caribe),Banca & Riesgo,Automatizado (RPA/IA),10,64769.9,1.98,1.0
+2025-09,Norte (Caribe),Banca & Riesgo,Manual,2,24259.81,37.61,1.0
+2025-09,Norte (Caribe),Salud & Farma,Automatizado (RPA/IA),12,93350.08,1.72,0.9167
+2025-09,Norte (Caribe),Salud & Farma,Manual,5,35586.91,26.74,1.0
+2025-09,Norte (Caribe),Telecomunicaciones,Automatizado (RPA/IA),9,67197.45,1.82,0.8889
+2025-09,Norte (Caribe),Telecomunicaciones,Manual,2,16101.45,31.53,1.0
+2025-09,Occidente (Pacífico),Banca & Riesgo,Automatizado (RPA/IA),7,30815.48,1.82,1.0
+2025-09,Occidente (Pacífico),Banca & Riesgo,Manual,6,43661.44,26.58,0.8333
+2025-09,Occidente (Pacífico),Salud & Farma,Automatizado (RPA/IA),11,87828.0,2.01,1.0
+2025-09,Occidente (Pacífico),Salud & Farma,Manual,3,10375.92,31.23,1.0
+2025-09,Occidente (Pacífico),Telecomunicaciones,Automatizado (RPA/IA),13,124501.78,1.45,1.0
+2025-09,Occidente (Pacífico),Telecomunicaciones,Manual,3,17533.25,29.59,1.0
+2025-09,Oriente,Banca & Riesgo,Automatizado (RPA/IA),5,40394.67,1.9,1.0
+2025-09,Oriente,Banca & Riesgo,Manual,3,30374.77,34.3,0.6667
+2025-09,Oriente,Salud & Farma,Automatizado (RPA/IA),6,47397.36,2.05,1.0
+2025-09,Oriente,Salud & Farma,Manual,3,24867.5,27.66,0.6667
+2025-09,Oriente,Telecomunicaciones,Automatizado (RPA/IA),4,35162.37,1.73,1.0
+2025-09,Oriente,Telecomunicaciones,Manual,5,56773.12,24.46,1.0
+2025-10,Centro (Bogotá),Banca & Riesgo,Automatizado (RPA/IA),27,213168.7,1.95,0.8519
+2025-10,Centro (Bogotá),Banca & Riesgo,Manual,9,93058.29,32.18,0.8889
+2025-10,Centro (Bogotá),Salud & Farma,Automatizado (RPA/IA),32,243619.66,1.69,0.9062
+2025-10,Centro (Bogotá),Salud & Farma,Manual,8,51565.23,34.38,0.875
+2025-10,Centro (Bogotá),Telecomunicaciones,Automatizado (RPA/IA),23,176956.58,1.68,0.8696
+2025-10,Centro (Bogotá),Telecomunicaciones,Manual,10,57568.73,33.46,1.0
+2025-10,Norte (Caribe),Banca & Riesgo,Automatizado (RPA/IA),9,77474.37,1.94,1.0
+2025-10,Norte (Caribe),Banca & Riesgo,Manual,3,22092.85,29.29,0.6667
+2025-10,Norte (Caribe),Salud & Farma,Automatizado (RPA/IA),9,98943.89,1.82,1.0
+2025-10,Norte (Caribe),Salud & Farma,Manual,5,35551.76,35.65,1.0
+2025-10,Norte (Caribe),Telecomunicaciones,Automatizado (RPA/IA),9,51625.45,2.05,1.0
+2025-10,Norte (Caribe),Telecomunicaciones,Manual,3,32238.73,30.3,0.6667
+2025-10,Occidente (Pacífico),Banca & Riesgo,Automatizado (RPA/IA),11,91532.61,1.84,1.0
+2025-10,Occidente (Pacífico),Banca & Riesgo,Manual,4,33488.72,35.9,1.0
+2025-10,Occidente (Pacífico),Salud & Farma,Automatizado (RPA/IA),14,101356.24,1.73,0.8571
+2025-10,Occidente (Pacífico),Salud & Farma,Manual,3,28517.28,31.56,1.0
+2025-10,Occidente (Pacífico),Telecomunicaciones,Automatizado (RPA/IA),7,44260.36,1.86,1.0
+2025-10,Occidente (Pacífico),Telecomunicaciones,Manual,1,6189.16,26.01,1.0
+2025-10,Oriente,Banca & Riesgo,Automatizado (RPA/IA),6,46618.16,1.62,1.0
+2025-10,Oriente,Banca & Riesgo,Manual,2,26606.18,21.87,1.0
+2025-10,Oriente,Salud & Farma,Automatizado (RPA/IA),8,69775.9,1.82,0.875
+2025-10,Oriente,Salud & Farma,Manual,2,14692.65,35.32,1.0
+2025-10,Oriente,Telecomunicaciones,Automatizado (RPA/IA),7,48447.72,1.28,1.0
+2025-10,Oriente,Telecomunicaciones,Manual,3,28368.84,31.33,1.0
+2025-11,Centro (Bogotá),Banca & Riesgo,Automatizado (RPA/IA),21,176424.2,1.59,1.0
+2025-11,Centro (Bogotá),Banca & Riesgo,Manual,4,16572.47,33.71,1.0
+2025-11,Centro (Bogotá),Salud & Farma,Automatizado (RPA/IA),23,178909.87,1.95,0.913
+2025-11,Centro (Bogotá),Salud & Farma,Manual,8,60923.9,30.87,0.875
+2025-11,Centro (Bogotá),Telecomunicaciones,Automatizado (RPA/IA),21,203132.31,2.11,0.9048
+2025-11,Centro (Bogotá),Telecomunicaciones,Manual,11,89106.65,27.34,1.0
+2025-11,Norte (Caribe),Banca & Riesgo,Automatizado (RPA/IA),14,106824.41,1.87,0.7857
+2025-11,Norte (Caribe),Banca & Riesgo,Manual,1,12622.04,20.32,1.0
+2025-11,Norte (Caribe),Salud & Farma,Automatizado (RPA/IA),8,63431.8,1.39,1.0
+2025-11,Norte (Caribe),Salud & Farma,Manual,4,22645.58,23.48,1.0
+2025-11,Norte (Caribe),Telecomunicaciones,Automatizado (RPA/IA),14,97894.6,1.61,0.9286
+2025-11,Norte (Caribe),Telecomunicaciones,Manual,4,31444.04,26.48,0.75
+2025-11,Occidente (Pacífico),Banca & Riesgo,Automatizado (RPA/IA),8,77187.69,1.76,1.0
+2025-11,Occidente (Pacífico),Banca & Riesgo,Manual,3,27665.28,31.03,1.0
+2025-11,Occidente (Pacífico),Salud & Farma,Automatizado (RPA/IA),7,61605.9,1.72,1.0
+2025-11,Occidente (Pacífico),Salud & Farma,Manual,2,19245.93,20.17,0.5
+2025-11,Occidente (Pacífico),Telecomunicaciones,Automatizado (RPA/IA),8,52747.01,1.76,1.0
+2025-11,Occidente (Pacífico),Telecomunicaciones,Manual,8,77732.27,32.39,1.0
+2025-11,Oriente,Banca & Riesgo,Automatizado (RPA/IA),9,88674.25,2.01,0.8889
+2025-11,Oriente,Salud & Farma,Automatizado (RPA/IA),8,76047.99,2.19,1.0
+2025-11,Oriente,Salud & Farma,Manual,1,6719.39,25.95,1.0
+2025-11,Oriente,Telecomunicaciones,Automatizado (RPA/IA),5,35949.68,1.72,1.0
+2025-11,Oriente,Telecomunicaciones,Manual,2,3292.94,23.28,1.0
+2025-12,Centro (Bogotá),Banca & Riesgo,Automatizado (RPA/IA),27,196848.92,1.89,0.963
+2025-12,Centro (Bogotá),Banca & Riesgo,Manual,9,60618.29,33.2,0.8889
+2025-12,Centro (Bogotá),Salud & Farma,Automatizado (RPA/IA),21,174193.96,1.6,0.9048
+2025-12,Centro (Bogotá),Salud & Farma,Manual,11,90275.18,29.11,0.9091
+2025-12,Centro (Bogotá),Telecomunicaciones,Automatizado (RPA/IA),30,241368.78,1.79,0.9
+2025-12,Centro (Bogotá),Telecomunicaciones,Manual,7,64015.59,25.2,0.7143
+2025-12,Norte (Caribe),Banca & Riesgo,Automatizado (RPA/IA),13,115843.08,1.72,0.9231
+2025-12,Norte (Caribe),Banca & Riesgo,Manual,5,44730.43,21.84,1.0
+2025-12,Norte (Caribe),Salud & Farma,Automatizado (RPA/IA),5,54567.09,2.28,1.0
+2025-12,Norte (Caribe),Salud & Farma,Manual,3,26594.08,27.59,0.6667
+2025-12,Norte (Caribe),Telecomunicaciones,Automatizado (RPA/IA),13,106740.09,1.9,0.8462
+2025-12,Norte (Caribe),Telecomunicaciones,Manual,4,26441.89,35.26,1.0
+2025-12,Occidente (Pacífico),Banca & Riesgo,Automatizado (RPA/IA),10,78402.64,1.5,1.0
+2025-12,Occidente (Pacífico),Banca & Riesgo,Manual,3,18144.47,24.61,1.0
+2025-12,Occidente (Pacífico),Salud & Farma,Automatizado (RPA/IA),8,56293.03,1.87,1.0
+2025-12,Occidente (Pacífico),Salud & Farma,Manual,4,26206.55,29.9,1.0
+2025-12,Occidente (Pacífico),Telecomunicaciones,Automatizado (RPA/IA),18,138150.6,1.67,1.0
+2025-12,Occidente (Pacífico),Telecomunicaciones,Manual,5,36211.9,26.04,1.0
+2025-12,Oriente,Banca & Riesgo,Automatizado (RPA/IA),8,58269.44,1.85,1.0
+2025-12,Oriente,Banca & Riesgo,Manual,6,54319.29,25.75,1.0
+2025-12,Oriente,Salud & Farma,Automatizado (RPA/IA),11,79506.14,1.65,1.0
+2025-12,Oriente,Telecomunicaciones,Automatizado (RPA/IA),6,41480.67,1.36,1.0
+2025-12,Oriente,Telecomunicaciones,Manual,2,27145.3,34.63,1.0
+2026-01,Centro (Bogotá),Banca & Riesgo,Automatizado (RPA/IA),21,173535.77,1.61,0.9048
+2026-01,Centro (Bogotá),Banca & Riesgo,Manual,12,94991.68,31.48,0.8333
+2026-01,Centro (Bogotá),Salud & Farma,Automatizado (RPA/IA),21,146543.44,1.58,1.0
+2026-01,Centro (Bogotá),Salud & Farma,Manual,6,35155.54,29.82,0.6667
+2026-01,Centro (Bogotá),Telecomunicaciones,Automatizado (RPA/IA),20,189922.15,1.76,0.95
+2026-01,Centro (Bogotá),Telecomunicaciones,Manual,12,84683.79,31.15,0.9167
+2026-01,Norte (Caribe),Banca & Riesgo,Automatizado (RPA/IA),9,61811.78,1.82,1.0
+2026-01,Norte (Caribe),Banca & Riesgo,Manual,7,50661.04,29.2,1.0
+2026-01,Norte (Caribe),Salud & Farma,Automatizado (RPA/IA),8,81185.57,2.03,0.875
+2026-01,Norte (Caribe),Salud & Farma,Manual,7,48934.78,30.13,0.8571
+2026-01,Norte (Caribe),Telecomunicaciones,Automatizado (RPA/IA),10,61742.9,1.65,1.0
+2026-01,Norte (Caribe),Telecomunicaciones,Manual,7,64123.44,31.98,1.0
+2026-01,Occidente (Pacífico),Banca & Riesgo,Automatizado (RPA/IA),11,94722.55,1.82,1.0
+2026-01,Occidente (Pacífico),Banca & Riesgo,Manual,6,47383.82,20.76,1.0
+2026-01,Occidente (Pacífico),Salud & Farma,Automatizado (RPA/IA),14,120903.83,1.47,0.8571
+2026-01,Occidente (Pacífico),Salud & Farma,Manual,2,16897.12,32.34,1.0
+2026-01,Occidente (Pacífico),Telecomunicaciones,Automatizado (RPA/IA),10,78821.9,1.4,1.0
+2026-01,Occidente (Pacífico),Telecomunicaciones,Manual,2,20773.19,33.58,1.0
+2026-01,Oriente,Banca & Riesgo,Automatizado (RPA/IA),17,123036.87,1.89,1.0
+2026-01,Oriente,Banca & Riesgo,Manual,1,9105.4,18.17,1.0
+2026-01,Oriente,Salud & Farma,Automatizado (RPA/IA),9,80605.88,2.0,1.0
+2026-01,Oriente,Salud & Farma,Manual,3,21933.59,25.07,1.0
+2026-01,Oriente,Telecomunicaciones,Automatizado (RPA/IA),5,24327.75,1.65,1.0
+2026-01,Oriente,Telecomunicaciones,Manual,1,10390.83,37.82,1.0
+2026-02,Centro (Bogotá),Banca & Riesgo,Automatizado (RPA/IA),24,199554.56,1.54,0.9583
+2026-02,Centro (Bogotá),Banca & Riesgo,Manual,8,60553.35,28.3,1.0
+2026-02,Centro (Bogotá),Salud & Farma,Automatizado (RPA/IA),20,158735.2,1.71,1.0
+2026-02,Centro (Bogotá),Salud & Farma,Manual,8,71416.45,31.72,0.875
+2026-02,Centro (Bogotá),Telecomunicaciones,Automatizado (RPA/IA),20,140574.34,1.74,0.9
+2026-02,Centro (Bogotá),Telecomunicaciones,Manual,8,63833.68,27.62,0.875
+2026-02,Norte (Caribe),Banca & Riesgo,Automatizado (RPA/IA),10,91274.49,1.35,1.0
+2026-02,Norte (Caribe),Banca & Riesgo,Manual,3,30816.41,29.42,0.6667
+2026-02,Norte (Caribe),Salud & Farma,Automatizado (RPA/IA),10,54845.05,1.49,1.0
+2026-02,Norte (Caribe),Salud & Farma,Manual,3,24587.92,30.63,1.0
+2026-02,Norte (Caribe),Telecomunicaciones,Automatizado (RPA/IA),13,67507.94,1.96,1.0
+2026-02,Norte (Caribe),Telecomunicaciones,Manual,5,36305.63,31.67,0.8
+2026-02,Occidente (Pacífico),Banca & Riesgo,Automatizado (RPA/IA),12,117731.25,1.93,0.9167
+2026-02,Occidente (Pacífico),Banca & Riesgo,Manual,4,37438.19,35.68,1.0
+2026-02,Occidente (Pacífico),Salud & Farma,Automatizado (RPA/IA),9,52121.62,1.49,1.0
+2026-02,Occidente (Pacífico),Salud & Farma,Manual,3,24051.51,27.32,1.0
+2026-02,Occidente (Pacífico),Telecomunicaciones,Automatizado (RPA/IA),6,45098.35,1.92,1.0
+2026-02,Occidente (Pacífico),Telecomunicaciones,Manual,4,28552.55,25.13,1.0
+2026-02,Oriente,Banca & Riesgo,Automatizado (RPA/IA),8,58074.81,1.64,0.875
+2026-02,Oriente,Banca & Riesgo,Manual,3,20225.33,34.58,1.0
+2026-02,Oriente,Salud & Farma,Automatizado (RPA/IA),7,50033.45,1.69,1.0
+2026-02,Oriente,Telecomunicaciones,Automatizado (RPA/IA),11,57745.12,2.0,1.0
+2026-02,Oriente,Telecomunicaciones,Manual,2,4170.44,23.48,1.0
+2026-03,Centro (Bogotá),Banca & Riesgo,Automatizado (RPA/IA),29,208963.24,1.67,1.0
+2026-03,Centro (Bogotá),Banca & Riesgo,Manual,13,94215.76,26.43,0.9231
+2026-03,Centro (Bogotá),Salud & Farma,Automatizado (RPA/IA),23,143377.33,1.58,0.9565
+2026-03,Centro (Bogotá),Salud & Farma,Manual,19,122747.73,29.14,0.9474
+2026-03,Centro (Bogotá),Telecomunicaciones,Automatizado (RPA/IA),15,126153.66,1.41,1.0
+2026-03,Centro (Bogotá),Telecomunicaciones,Manual,9,54914.14,31.64,1.0
+2026-03,Norte (Caribe),Banca & Riesgo,Automatizado (RPA/IA),8,64594.02,1.46,1.0
+2026-03,Norte (Caribe),Banca & Riesgo,Manual,4,30511.25,20.23,1.0
+2026-03,Norte (Caribe),Salud & Farma,Automatizado (RPA/IA),12,78590.0,1.98,0.9167
+2026-03,Norte (Caribe),Salud & Farma,Manual,6,72107.76,28.07,1.0
+2026-03,Norte (Caribe),Telecomunicaciones,Automatizado (RPA/IA),10,83452.42,1.74,0.9
+2026-03,Norte (Caribe),Telecomunicaciones,Manual,4,37337.14,25.47,1.0
+2026-03,Occidente (Pacífico),Banca & Riesgo,Automatizado (RPA/IA),3,22564.32,1.54,1.0
+2026-03,Occidente (Pacífico),Banca & Riesgo,Manual,7,52256.98,33.76,1.0
+2026-03,Occidente (Pacífico),Salud & Farma,Automatizado (RPA/IA),3,22509.08,1.71,1.0
+2026-03,Occidente (Pacífico),Salud & Farma,Manual,4,30849.67,30.98,0.75
+2026-03,Occidente (Pacífico),Telecomunicaciones,Automatizado (RPA/IA),8,39924.45,1.95,1.0
+2026-03,Occidente (Pacífico),Telecomunicaciones,Manual,4,24463.52,36.41,0.75
+2026-03,Oriente,Banca & Riesgo,Automatizado (RPA/IA),11,78252.3,1.8,1.0
+2026-03,Oriente,Banca & Riesgo,Manual,3,17558.34,25.18,1.0
+2026-03,Oriente,Salud & Farma,Automatizado (RPA/IA),8,69395.82,1.47,1.0
+2026-03,Oriente,Salud & Farma,Manual,4,19722.97,30.51,0.75
+2026-03,Oriente,Telecomunicaciones,Automatizado (RPA/IA),11,99118.96,1.93,1.0
+2026-03,Oriente,Telecomunicaciones,Manual,3,13602.98,34.57,1.0
+2026-04,Centro (Bogotá),Banca & Riesgo,Automatizado (RPA/IA),16,130430.54,1.66,0.9375
+2026-04,Centro (Bogotá),Banca & Riesgo,Manual,12,88918.91,29.3,0.9167
+2026-04,Centro (Bogotá),Salud & Farma,Automatizado (RPA/IA),22,187061.73,1.7,0.9091
+2026-04,Centro (Bogotá),Salud & Farma,Manual,4,32352.86,31.91,1.0
+2026-04,Centro (Bogotá),Telecomunicaciones,Automatizado (RPA/IA),17,165728.26,1.75,0.8235
+2026-04,Centro (Bogotá),Telecomunicaciones,Manual,3,20344.02,30.15,1.0
+2026-04,Norte (Caribe),Banca & Riesgo,Automatizado (RPA/IA),14,113499.66,1.6,0.9286
+2026-04,Norte (Caribe),Banca & Riesgo,Manual,9,74556.12,32.35,1.0
+2026-04,Norte (Caribe),Salud & Farma,Automatizado (RPA/IA),8,80848.14,1.66,1.0
+2026-04,Norte (Caribe),Salud & Farma,Manual,2,14961.84,42.0,1.0
+2026-04,Norte (Caribe),Telecomunicaciones,Automatizado (RPA/IA),9,71354.16,2.02,0.8889
+2026-04,Norte (Caribe),Telecomunicaciones,Manual,3,13460.55,23.02,1.0
+2026-04,Occidente (Pacífico),Banca & Riesgo,Automatizado (RPA/IA),8,61106.77,1.7,1.0
+2026-04,Occidente (Pacífico),Banca & Riesgo,Manual,2,10062.56,23.4,1.0
+2026-04,Occidente (Pacífico),Salud & Farma,Automatizado (RPA/IA),13,114250.63,1.84,0.9231
+2026-04,Occidente (Pacífico),Salud & Farma,Manual,1,9690.5,44.08,1.0
+2026-04,Occidente (Pacífico),Telecomunicaciones,Automatizado (RPA/IA),16,112793.93,1.69,0.9375
+2026-04,Occidente (Pacífico),Telecomunicaciones,Manual,9,82546.07,29.99,1.0
+2026-04,Oriente,Banca & Riesgo,Automatizado (RPA/IA),7,60386.53,1.87,1.0
+2026-04,Oriente,Banca & Riesgo,Manual,4,43165.92,27.62,1.0
+2026-04,Oriente,Salud & Farma,Automatizado (RPA/IA),9,60060.77,2.07,0.8889
+2026-04,Oriente,Salud & Farma,Manual,1,9358.8,15.0,1.0
+2026-04,Oriente,Telecomunicaciones,Automatizado (RPA/IA),7,60243.25,1.89,1.0
+2026-04,Oriente,Telecomunicaciones,Manual,5,47000.89,28.84,1.0
+2026-05,Centro (Bogotá),Banca & Riesgo,Automatizado (RPA/IA),20,147171.7,1.54,0.9
+2026-05,Centro (Bogotá),Banca & Riesgo,Manual,7,58882.52,24.31,1.0
+2026-05,Centro (Bogotá),Salud & Farma,Automatizado (RPA/IA),31,239418.34,2.12,0.8387
+2026-05,Centro (Bogotá),Salud & Farma,Manual,10,95077.66,27.9,1.0
+2026-05,Centro (Bogotá),Telecomunicaciones,Automatizado (RPA/IA),24,208249.71,1.7,1.0
+2026-05,Centro (Bogotá),Telecomunicaciones,Manual,13,83649.17,26.42,0.9231
+2026-05,Norte (Caribe),Banca & Riesgo,Automatizado (RPA/IA),12,102383.44,1.76,1.0
+2026-05,Norte (Caribe),Banca & Riesgo,Manual,4,42949.67,32.91,0.75
+2026-05,Norte (Caribe),Salud & Farma,Automatizado (RPA/IA),10,76034.62,1.9,1.0
+2026-05,Norte (Caribe),Salud & Farma,Manual,5,44027.32,26.06,1.0
+2026-05,Norte (Caribe),Telecomunicaciones,Automatizado (RPA/IA),9,84449.04,1.87,1.0
+2026-05,Occidente (Pacífico),Banca & Riesgo,Automatizado (RPA/IA),8,61492.82,1.94,1.0
+2026-05,Occidente (Pacífico),Banca & Riesgo,Manual,5,37695.26,24.2,1.0
+2026-05,Occidente (Pacífico),Salud & Farma,Automatizado (RPA/IA),14,107025.66,1.63,1.0
+2026-05,Occidente (Pacífico),Salud & Farma,Manual,7,31174.96,30.42,1.0
+2026-05,Occidente (Pacífico),Telecomunicaciones,Automatizado (RPA/IA),15,92388.03,2.25,0.8667
+2026-05,Occidente (Pacífico),Telecomunicaciones,Manual,4,25892.44,32.76,1.0
+2026-05,Oriente,Banca & Riesgo,Automatizado (RPA/IA),10,65156.47,1.78,1.0
+2026-05,Oriente,Banca & Riesgo,Manual,1,14728.05,28.66,1.0
+2026-05,Oriente,Salud & Farma,Automatizado (RPA/IA),3,23501.28,1.27,1.0
+2026-05,Oriente,Salud & Farma,Manual,3,15258.89,25.9,1.0
+2026-05,Oriente,Telecomunicaciones,Automatizado (RPA/IA),10,69254.49,2.02,0.9
+2026-05,Oriente,Telecomunicaciones,Manual,3,31383.63,31.58,1.0
+2026-06,Centro (Bogotá),Banca & Riesgo,Automatizado (RPA/IA),23,117666.55,1.93,0.9565
+2026-06,Centro (Bogotá),Banca & Riesgo,Manual,11,101136.91,27.21,0.8182
+2026-06,Centro (Bogotá),Salud & Farma,Automatizado (RPA/IA),21,189273.91,1.62,1.0
+2026-06,Centro (Bogotá),Salud & Farma,Manual,6,56544.25,22.78,1.0
+2026-06,Centro (Bogotá),Telecomunicaciones,Automatizado (RPA/IA),26,241765.68,1.93,0.9615
+2026-06,Centro (Bogotá),Telecomunicaciones,Manual,8,61885.35,24.54,1.0
+2026-06,Norte (Caribe),Banca & Riesgo,Automatizado (RPA/IA),6,42499.06,1.37,1.0
+2026-06,Norte (Caribe),Banca & Riesgo,Manual,1,11769.81,35.85,1.0
+2026-06,Norte (Caribe),Salud & Farma,Automatizado (RPA/IA),10,84008.36,1.9,0.9
+2026-06,Norte (Caribe),Salud & Farma,Manual,2,27137.27,21.96,1.0
+2026-06,Norte (Caribe),Telecomunicaciones,Automatizado (RPA/IA),9,63209.28,2.16,1.0
+2026-06,Norte (Caribe),Telecomunicaciones,Manual,5,43293.23,23.96,1.0
+2026-06,Occidente (Pacífico),Banca & Riesgo,Automatizado (RPA/IA),5,33390.68,2.01,1.0
+2026-06,Occidente (Pacífico),Banca & Riesgo,Manual,4,31527.35,30.82,1.0
+2026-06,Occidente (Pacífico),Salud & Farma,Automatizado (RPA/IA),13,104632.84,1.72,1.0
+2026-06,Occidente (Pacífico),Salud & Farma,Manual,3,31063.01,31.19,1.0
+2026-06,Occidente (Pacífico),Telecomunicaciones,Automatizado (RPA/IA),9,69306.9,1.58,1.0
+2026-06,Occidente (Pacífico),Telecomunicaciones,Manual,4,28948.8,38.14,0.75
+2026-06,Oriente,Banca & Riesgo,Automatizado (RPA/IA),2,15422.05,1.55,1.0
+2026-06,Oriente,Banca & Riesgo,Manual,4,30751.37,29.26,1.0
+2026-06,Oriente,Salud & Farma,Automatizado (RPA/IA),9,71349.25,1.64,1.0
+2026-06,Oriente,Salud & Farma,Manual,3,23287.75,29.73,1.0
+2026-06,Oriente,Telecomunicaciones,Automatizado (RPA/IA),10,75727.55,1.38,1.0
+2026-06,Oriente,Telecomunicaciones,Manual,2,4779.51,33.11,1.0
+2026-07,Centro (Bogotá),Banca & Riesgo,Automatizado (RPA/IA),30,194381.79,1.72,0.9667
+2026-07,Centro (Bogotá),Banca & Riesgo,Manual,9,87925.82,27.39,0.7778
+2026-07,Centro (Bogotá),Salud & Farma,Automatizado (RPA/IA),29,233704.61,1.93,0.9655
+2026-07,Centro (Bogotá),Salud & Farma,Manual,17,124423.63,31.67,0.9412
+2026-07,Centro (Bogotá),Telecomunicaciones,Automatizado (RPA/IA),29,216406.47,1.71,0.9655
+2026-07,Centro (Bogotá),Telecomunicaciones,Manual,11,49873.98,29.97,1.0
+2026-07,Norte (Caribe),Banca & Riesgo,Automatizado (RPA/IA),6,48790.51,1.99,0.8333
+2026-07,Norte (Caribe),Banca & Riesgo,Manual,7,64773.17,27.61,1.0
+2026-07,Norte (Caribe),Salud & Farma,Automatizado (RPA/IA),13,96552.85,1.9,1.0
+2026-07,Norte (Caribe),Salud & Farma,Manual,4,30956.46,28.98,1.0
+2026-07,Norte (Caribe),Telecomunicaciones,Automatizado (RPA/IA),12,112239.37,1.61,1.0
+2026-07,Norte (Caribe),Telecomunicaciones,Manual,4,33784.77,35.02,1.0
+2026-07,Occidente (Pacífico),Banca & Riesgo,Automatizado (RPA/IA),10,72337.11,1.75,0.8
+2026-07,Occidente (Pacífico),Banca & Riesgo,Manual,2,24163.5,27.11,1.0
+2026-07,Occidente (Pacífico),Salud & Farma,Automatizado (RPA/IA),16,122798.11,1.34,0.9375
+2026-07,Occidente (Pacífico),Salud & Farma,Manual,5,42450.78,25.66,1.0
+2026-07,Occidente (Pacífico),Telecomunicaciones,Automatizado (RPA/IA),11,77165.73,1.58,0.9091
+2026-07,Occidente (Pacífico),Telecomunicaciones,Manual,5,27357.17,30.82,1.0
+2026-07,Oriente,Banca & Riesgo,Automatizado (RPA/IA),8,53895.74,1.96,1.0
+2026-07,Oriente,Banca & Riesgo,Manual,4,32907.45,23.08,0.75
+2026-07,Oriente,Salud & Farma,Automatizado (RPA/IA),6,46885.87,1.64,0.8333
+2026-07,Oriente,Salud & Farma,Manual,5,31348.81,25.03,1.0
+2026-07,Oriente,Telecomunicaciones,Automatizado (RPA/IA),7,54240.97,1.98,1.0
+2026-07,Oriente,Telecomunicaciones,Manual,1,14781.11,42.81,1.0
+2026-08,Centro (Bogotá),Banca & Riesgo,Automatizado (RPA/IA),22,188469.71,1.73,0.9545
+2026-08,Centro (Bogotá),Banca & Riesgo,Manual,11,113398.65,31.28,0.9091
+2026-08,Centro (Bogotá),Salud & Farma,Automatizado (RPA/IA),28,237075.91,1.67,0.8929
+2026-08,Centro (Bogotá),Salud & Farma,Manual,11,68861.07,34.78,1.0
+2026-08,Centro (Bogotá),Telecomunicaciones,Automatizado (RPA/IA),19,166312.65,1.84,0.9474
+2026-08,Centro (Bogotá),Telecomunicaciones,Manual,3,13614.98,27.8,1.0
+2026-08,Norte (Caribe),Banca & Riesgo,Automatizado (RPA/IA),12,108955.67,1.95,0.9167
+2026-08,Norte (Caribe),Banca & Riesgo,Manual,5,31439.61,27.51,1.0
+2026-08,Norte (Caribe),Salud & Farma,Automatizado (RPA/IA),10,92227.81,1.55,1.0
+2026-08,Norte (Caribe),Salud & Farma,Manual,7,62131.3,34.0,1.0
+2026-08,Norte (Caribe),Telecomunicaciones,Automatizado (RPA/IA),8,73460.51,1.6,0.875
+2026-08,Norte (Caribe),Telecomunicaciones,Manual,3,34065.15,21.69,1.0
+2026-08,Occidente (Pacífico),Banca & Riesgo,Automatizado (RPA/IA),6,60202.65,2.57,1.0
+2026-08,Occidente (Pacífico),Banca & Riesgo,Manual,4,29317.3,27.72,1.0
+2026-08,Occidente (Pacífico),Salud & Farma,Automatizado (RPA/IA),8,60035.83,1.39,1.0
+2026-08,Occidente (Pacífico),Salud & Farma,Manual,5,43349.28,23.79,1.0
+2026-08,Occidente (Pacífico),Telecomunicaciones,Automatizado (RPA/IA),11,80663.08,1.79,0.8182
+2026-08,Occidente (Pacífico),Telecomunicaciones,Manual,3,18927.21,41.99,1.0
+2026-08,Oriente,Banca & Riesgo,Automatizado (RPA/IA),6,49443.55,1.8,0.6667
+2026-08,Oriente,Banca & Riesgo,Manual,4,14148.55,26.08,1.0
+2026-08,Oriente,Salud & Farma,Automatizado (RPA/IA),6,35393.98,1.8,0.8333
+2026-08,Oriente,Salud & Farma,Manual,2,22391.24,30.46,1.0
+2026-08,Oriente,Telecomunicaciones,Automatizado (RPA/IA),3,26906.4,2.19,0.6667
+2026-08,Oriente,Telecomunicaciones,Manual,1,13732.09,34.35,1.0
+2026-09,Centro (Bogotá),Banca & Riesgo,Automatizado (RPA/IA),21,163511.13,1.65,0.8571
+2026-09,Centro (Bogotá),Banca & Riesgo,Manual,9,76892.12,32.38,0.8889
+2026-09,Centro (Bogotá),Salud & Farma,Automatizado (RPA/IA),24,213171.77,1.87,0.7917
+2026-09,Centro (Bogotá),Salud & Farma,Manual,11,83518.82,31.68,1.0
+2026-09,Centro (Bogotá),Telecomunicaciones,Automatizado (RPA/IA),30,219245.65,1.66,0.8667
+2026-09,Centro (Bogotá),Telecomunicaciones,Manual,7,45223.13,31.27,0.8571
+2026-09,Norte (Caribe),Banca & Riesgo,Automatizado (RPA/IA),10,70957.24,1.77,1.0
+2026-09,Norte (Caribe),Banca & Riesgo,Manual,4,21104.81,30.91,1.0
+2026-09,Norte (Caribe),Salud & Farma,Automatizado (RPA/IA),12,95301.55,2.02,1.0
+2026-09,Norte (Caribe),Salud & Farma,Manual,5,28885.17,34.83,1.0
+2026-09,Norte (Caribe),Telecomunicaciones,Automatizado (RPA/IA),8,46211.34,1.5,0.75
+2026-09,Norte (Caribe),Telecomunicaciones,Manual,3,14420.21,31.08,1.0
+2026-09,Occidente (Pacífico),Banca & Riesgo,Automatizado (RPA/IA),13,64133.65,1.53,0.9231
+2026-09,Occidente (Pacífico),Banca & Riesgo,Manual,2,21282.31,26.34,1.0
+2026-09,Occidente (Pacífico),Salud & Farma,Automatizado (RPA/IA),12,93502.8,1.84,1.0
+2026-09,Occidente (Pacífico),Salud & Farma,Manual,3,22359.8,38.34,1.0
+2026-09,Occidente (Pacífico),Telecomunicaciones,Automatizado (RPA/IA),7,64728.19,2.02,1.0
+2026-09,Occidente (Pacífico),Telecomunicaciones,Manual,5,34356.19,31.14,0.8
+2026-09,Oriente,Banca & Riesgo,Automatizado (RPA/IA),7,40934.64,1.69,1.0
+2026-09,Oriente,Banca & Riesgo,Manual,2,25865.39,32.56,1.0
+2026-09,Oriente,Salud & Farma,Automatizado (RPA/IA),8,82617.64,2.27,0.875
+2026-09,Oriente,Salud & Farma,Manual,2,11262.29,28.29,1.0
+2026-09,Oriente,Telecomunicaciones,Automatizado (RPA/IA),8,82273.83,1.52,1.0
+2026-09,Oriente,Telecomunicaciones,Manual,3,12416.86,37.87,1.0
+2026-10,Centro (Bogotá),Banca & Riesgo,Automatizado (RPA/IA),36,306920.68,1.56,0.8889
+2026-10,Centro (Bogotá),Banca & Riesgo,Manual,9,85610.1,27.64,0.8889
+2026-10,Centro (Bogotá),Salud & Farma,Automatizado (RPA/IA),30,267611.08,1.82,1.0
+2026-10,Centro (Bogotá),Salud & Farma,Manual,10,71165.44,28.14,1.0
+2026-10,Centro (Bogotá),Telecomunicaciones,Automatizado (RPA/IA),22,156794.56,1.52,0.9545
+2026-10,Centro (Bogotá),Telecomunicaciones,Manual,8,75731.53,33.68,1.0
+2026-10,Norte (Caribe),Banca & Riesgo,Automatizado (RPA/IA),9,61561.13,1.37,1.0
+2026-10,Norte (Caribe),Banca & Riesgo,Manual,3,26613.89,24.44,0.6667
+2026-10,Norte (Caribe),Salud & Farma,Automatizado (RPA/IA),13,100036.04,1.93,0.8462
+2026-10,Norte (Caribe),Salud & Farma,Manual,4,35872.76,23.87,1.0
+2026-10,Norte (Caribe),Telecomunicaciones,Automatizado (RPA/IA),8,70524.42,1.8,1.0
+2026-10,Norte (Caribe),Telecomunicaciones,Manual,12,116557.0,28.55,0.75
+2026-10,Occidente (Pacífico),Banca & Riesgo,Automatizado (RPA/IA),12,94763.93,1.92,0.8333
+2026-10,Occidente (Pacífico),Banca & Riesgo,Manual,5,43370.63,32.99,1.0
+2026-10,Occidente (Pacífico),Salud & Farma,Automatizado (RPA/IA),13,88940.8,1.84,0.9231
+2026-10,Occidente (Pacífico),Salud & Farma,Manual,6,47529.35,27.94,1.0
+2026-10,Occidente (Pacífico),Telecomunicaciones,Automatizado (RPA/IA),12,89521.48,2.14,0.9167
+2026-10,Occidente (Pacífico),Telecomunicaciones,Manual,5,45554.89,38.68,1.0
+2026-10,Oriente,Banca & Riesgo,Automatizado (RPA/IA),8,74590.17,1.92,1.0
+2026-10,Oriente,Banca & Riesgo,Manual,2,13720.78,20.0,1.0
+2026-10,Oriente,Salud & Farma,Automatizado (RPA/IA),5,39171.0,1.5,1.0
+2026-10,Oriente,Salud & Farma,Manual,5,39796.83,33.52,1.0
+2026-10,Oriente,Telecomunicaciones,Automatizado (RPA/IA),11,63312.99,1.98,0.9091
+2026-10,Oriente,Telecomunicaciones,Manual,4,34866.36,29.24,1.0
+2026-11,Centro (Bogotá),Banca & Riesgo,Automatizado (RPA/IA),25,216740.33,1.86,0.96
+2026-11,Centro (Bogotá),Banca & Riesgo,Manual,7,65263.47,34.89,1.0
+2026-11,Centro (Bogotá),Salud & Farma,Automatizado (RPA/IA),16,102482.84,1.91,1.0
+2026-11,Centro (Bogotá),Salud & Farma,Manual,10,101683.44,34.44,1.0
+2026-11,Centro (Bogotá),Telecomunicaciones,Automatizado (RPA/IA),33,260302.55,1.61,0.9697
+2026-11,Centro (Bogotá),Telecomunicaciones,Manual,9,49581.07,28.51,1.0
+2026-11,Norte (Caribe),Banca & Riesgo,Automatizado (RPA/IA),15,99563.26,1.9,0.8667
+2026-11,Norte (Caribe),Banca & Riesgo,Manual,5,47191.63,30.7,0.8
+2026-11,Norte (Caribe),Salud & Farma,Automatizado (RPA/IA),13,110852.96,2.07,1.0
+2026-11,Norte (Caribe),Salud & Farma,Manual,2,9216.23,37.34,1.0
+2026-11,Norte (Caribe),Telecomunicaciones,Automatizado (RPA/IA),10,70128.53,1.63,0.9
+2026-11,Norte (Caribe),Telecomunicaciones,Manual,5,44849.75,30.81,1.0
+2026-11,Occidente (Pacífico),Banca & Riesgo,Automatizado (RPA/IA),9,75960.73,1.48,0.8889
+2026-11,Occidente (Pacífico),Banca & Riesgo,Manual,3,31443.32,38.5,1.0
+2026-11,Occidente (Pacífico),Salud & Farma,Automatizado (RPA/IA),13,100605.54,1.96,0.8462
+2026-11,Occidente (Pacífico),Salud & Farma,Manual,7,43698.98,29.28,1.0
+2026-11,Occidente (Pacífico),Telecomunicaciones,Automatizado (RPA/IA),10,96006.9,1.84,1.0
+2026-11,Occidente (Pacífico),Telecomunicaciones,Manual,7,58065.48,33.43,1.0
+2026-11,Oriente,Banca & Riesgo,Automatizado (RPA/IA),5,37884.4,1.49,0.8
+2026-11,Oriente,Banca & Riesgo,Manual,2,16569.21,27.84,1.0
+2026-11,Oriente,Salud & Farma,Automatizado (RPA/IA),10,82676.06,1.72,1.0
+2026-11,Oriente,Salud & Farma,Manual,3,21161.84,24.48,1.0
+2026-11,Oriente,Telecomunicaciones,Automatizado (RPA/IA),10,76826.7,1.57,1.0
+2026-11,Oriente,Telecomunicaciones,Manual,1,6766.43,18.97,1.0
+2026-12,Centro (Bogotá),Banca & Riesgo,Automatizado (RPA/IA),1,2125.6,1.03,1.0
+2026-12,Centro (Bogotá),Salud & Farma,Automatizado (RPA/IA),3,9619.46,2.35,1.0
+2026-12,Centro (Bogotá),Telecomunicaciones,Automatizado (RPA/IA),1,6347.99,2.93,1.0
+2026-12,Centro (Bogotá),Telecomunicaciones,Manual,1,14056.0,41.68,1.0
+2026-12,Norte (Caribe),Telecomunicaciones,Automatizado (RPA/IA),1,10892.82,1.3,1.0
+2026-12,Occidente (Pacífico),Banca & Riesgo,Manual,1,10586.53,20.86,1.0
+2026-12,Oriente,Banca & Riesgo,Automatizado (RPA/IA),2,17521.83,2.41,0.5
+2026-12,Oriente,Telecomunicaciones,Manual,1,3455.01,26.9,1.0
